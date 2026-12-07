@@ -1,0 +1,470 @@
+# Totianquiz (Pylon México): traducciones al español de México de textos que
+# NO existen en config/locales/es.yml (sin este archivo se verían en inglés).
+#
+# Generado a partir de config/locales/en.yml de OFN v7.0.3. Cuando OFN publique
+# la traducción oficial de alguna de estas claves, la de aquí seguirá teniendo
+# prioridad; se puede borrar la clave para usar la oficial.
+es:
+  activerecord:
+    errors:
+      models:
+        customer_account_transaction:
+          attributes:
+            amount:
+              exceeds_available_credit: no se puede deducir más que el crédito disponible (%{available_credit})
+  admin:
+    connected_app_settings:
+      edit:
+        connected_apps_enabled:
+          affiliate_sales_data: API de pedidos anonimizados de DFC con fines de investigación
+    customer_account_transaction:
+      form:
+        confirm: ¿Seguro que quieres aplicar %{currency}%{amount} de crédito?
+        confirm_deduct: ¿Seguro que quieres deducir %{currency}%{amount} de crédito?
+        negative_amount_hint: Con permisos de superadministración puedes ingresar un monto negativo para descontar crédito.
+        submit: Agregar crédito
+      index:
+        add_credit: Agregar crédito
+    customers:
+      destroy:
+        has_outstanding_credit: 'No se pudo eliminar: este cliente tiene un saldo de crédito pendiente. Por favor, reembólsalo antes de eliminarlo.'
+      index:
+        enterprise_abn: RFC
+        enterprise_acn: Número ACN
+        enterprise_charges_sales_tax: ¿Impuestos?
+        enterprise_name: Nombre de la organización
+        individual: Persona física
+    dfc_product_imports:
+      connection_invalid_html: 'Falló la conexión con tu cuenta OIDC.
+
+        Por favor, actualiza tu conexión OIDC en: %{oidc_settings_link}
+
+        '
+      index:
+        absent_products:
+          one: 'Un producto ya no está en el catálogo.
+
+            Se marcará como no disponible al restablecer su existencia a cero.
+
+            '
+          other: '%{count} productos ya no están en el catálogo.
+
+            Se marcarán como no disponibles al restablecer su existencia a cero.
+
+            '
+    enterprises:
+      admin_index:
+        manager_email: Correo electrónico de la persona gerente
+        owner_email: Correo electrónico de la persona propietaria
+        search_legend: Buscar organizaciones
+      form:
+        connected_apps:
+          affiliate_sales_data:
+            description: INRAE y UFC QUE CHOISIR se han unido para estudiar los precios de los alimentos en sistemas alimentarios cortos y compararlos con los precios del supermercado, para un conjunto determinado de productos. Los datos que utiliza INRAE se mezclan con datos de otras plataformas de circuitos cortos de Francia. Ningún precio individual de producto se divulgará públicamente a través de este proyecto.
+            link_label_html: Conoce más sobre este proyecto de investigación <i class="icon-external-link"></i>
+            link_url: https://apropos.coopcircuits.fr/
+            tagline: Permite que este proyecto de investigación acceda a los datos de tus pedidos de forma anónima.
+            title: Investigación INRAE / UFC QUE CHOISIR
+          discover_regen:
+            description: Las productoras elegibles pueden mostrar sus credenciales regenerativas, prácticas agrícolas y más mediante un perfil publicado. Esto facilita que los compradores encuentren productos regenerativos y se conecten con las productoras que les interesan.
+            link_label: Administrar publicación
+            link_label_html: Conoce más sobre Discover Regenerative <i class="icon-external-link"></i>
+            link_url: https://about.openfoodnetwork.org.au/regen-produce-portal/
+            note: 'Tu cuenta de Totianquiz está conectada a Discover Regenerative.
+
+              Aquí puedes agregar o actualizar la información de tu publicación en Discover Regenerative.
+
+              '
+            tagline: Permite que Discover Regenerative publique la información de tu organización.
+            title: Discover Regenerative
+          vine:
+            api_parameters_empty: Por favor, ingresa una clave de API y un secreto
+            api_parameters_error: Verifica que hayas ingresado correctamente tu clave de API y tu secreto; si el error persiste, contacta a la persona administradora de tu instancia
+            connection_error: Error de conexión con la API, por favor intenta de nuevo
+            description: Para habilitar VINE en tu organización, ingresa tu clave de API y tu secreto.
+            link_label_html: VINE <i class="icon-external-link"></i>
+            link_url: https://vine.openfoodnetwork.org.au
+            setup_error: La API de VINE no está configurada, por favor contacta a la persona administradora de tu instancia
+            vine_api_key: Clave de API de VINE
+            vine_secret: Secreto de VINE
+        primary_details:
+          external_billing_id: ID de facturación externa
+          external_billing_id_placeholder: p. ej. INV-2024-123456
+          visible_in_search_tip: Las tiendas pueden ser <br />1. visibles públicamente, apareciendo en el mapa y en los listados de Totianquiz. <br />2. Ocultas en mapas y listados, pero referenciadas por otras tiendas y enlazadas en su perfil. <br />3. Completamente ocultas.
+        shop_preferences:
+          order_cycle_order:
+            description: Define el orden de los ciclos de pedido en el menú desplegable que usan las personas compradoras para elegir cuándo recibirán su pedido.
+          product_order:
+            description: Define el orden en que aparecen los productos en tu tienda, de arriba hacia abajo. Al ordenar por categoría, los filtros de categoría siguen el mismo orden.
+          property_order:
+            description: Las propiedades que agregues aquí aparecen primero en los filtros de tu tienda, en este orden. Esto no cambia el orden de los productos.
+            title: Orden de los filtros de propiedades
+          sections:
+            order_cycles: Ciclos de pedido
+            product_display: Visualización de productos
+            shopfront: Tienda
+            supplier_access: Acceso de proveedoras
+        users:
+          set_as_contact: Establecer a %{email} como contacto
+          set_as_owner: Establecer a %{email} como propietaria
+    oidc_settings:
+      index:
+        connected: Tu cuenta está vinculada a %{uid}.
+        les_communs_link: Servidor Open ID de Les Communs
+        link_account_button: Vincular tu cuenta OIDC de Les Communs
+        link_your_account: Primero necesitas vincular tu cuenta con el proveedor de autorización que usa DFC (Les Communs Open ID Connect).
+        note_expiry: 'Los tokens para acceder a las aplicaciones conectadas han expirado. Por favor, actualiza la
+
+          conexión de tu cuenta para que todas las integraciones sigan funcionando.
+
+          '
+        title: Configuración de OIDC
+    order_cycles:
+      checkout_options:
+        no_payment_methods: Cada distribuidora de este ciclo de pedido requiere al menos un método de pago.
+        no_shipping_methods: Cada distribuidora de este ciclo de pedido requiere al menos un método de envío.
+    orders:
+      nothing_to_capture: No hay pagos que se puedan capturar para este pedido.
+    product_import:
+      product_headings:
+        group_buy: Compra en grupo
+        group_buy_unit_size: Tamaño de unidad a granel
+    products_page:
+      variant_row:
+        sourced_from: 'Origen: %{source_name} (%{source_id}); Productora: %{producer_name}'
+    products_v3:
+      create_linked_variant:
+        success: Variante vinculada creada correctamente
+      filters:
+        all_enterprises: Todas las organizaciones
+        search_for_enterprises: Buscar organizaciones
+        select_enterprise: Seleccionar organización
+      tag_rules:
+        rules_per_tag:
+          one: '%{tag} tiene 1 regla'
+          other: '%{tag} tiene %{count} reglas'
+    reports:
+      percentage: '%{value} %'
+      rendering_options:
+        metadata_rows: Filas de metadatos
+      show:
+        report_taking_longer: 'Lo sentimos, este reporte tardó demasiado en procesarse. Puede contener muchos datos o estamos ocupados con otros reportes. Puedes intentarlo de nuevo más tarde.
+
+          '
+        report_taking_longer_html: 'Este reporte está tardando más en procesarse. Puede contener muchos datos o estamos ocupados con otros reportes. Cuando termine, te notificaremos por correo electrónico.
+
+          '
+    resend_confirmation_emails_feedback:
+      one: Correo de confirmación enviado para 1 pedido.
+      other: Correos de confirmación enviados para %{count} pedidos.
+    select2:
+      minimal_search_length: Por favor, ingresa %{count} o más caracteres
+    send_invoice_feedback:
+      one: Correo de factura enviado para 1 pedido.
+      other: Correos de factura enviados para %{count} pedidos.
+    shared:
+      stimulus_pagination:
+        page: Página %{number}
+    tag_rules:
+      confirm_delete: ¿Seguro que quieres eliminar esta regla?
+      destroy_error: Hubo un problema al eliminar la regla de etiqueta
+      not_supported_type: Tipo de regla de etiqueta no compatible
+    user_invitations:
+      new:
+        description: Invita a una persona usuaria a registrarse y convertirse en gerente de esta organización.
+        eg_email_address: p. ej. correo electrónico de una persona usuaria nueva o existente
+    vouchers:
+      new:
+        flat_rate: Fija
+  api:
+    missing_parameter: 'Falta un parámetro requerido o está vacío: %{param}'
+    unpermitted_parameters: 'Parámetros no permitidos en esta solicitud: %{params}'
+  cart_sidebar_component:
+    items_in_cart:
+      one: '%{count} artículo en tu carrito'
+      other: '%{count} artículos en tu carrito'
+  checkout:
+    errors:
+      no_shipping_methods_available: No es posible finalizar la compra porque no hay opciones de envío. Por favor, contacta a la persona responsable de la tienda.
+      voucher_code_not_found: no es válido. No existe o ya se canjeó por completo
+    step2:
+      form:
+        card_month:
+          placeholder: '01'
+        card_verification_value:
+          placeholder: '123'
+        card_year:
+          placeholder: '2020'
+      voucher:
+        apply: Aplicar
+  checkout_details_title: Detalles del pago
+  checkout_payment_title: Pago
+  components:
+    add_to_cart:
+      add: Agregar %{name} al carrito
+      decrease: Disminuir la cantidad de %{name}
+      decrease_max: Disminuir la cantidad máxima de %{name}
+      increase: Aumentar la cantidad de %{name}
+      increase_max: Aumentar la cantidad máxima de %{name}
+      max_quantity: Cantidad máxima de %{name}
+      quantity: Cantidad de %{name}
+    shop_variant_list:
+      from_producer_html: de %{name}
+      price_breakdown: Desglose del precio de %{name}
+      unit_price_info: Acerca del precio unitario de %{name}
+    shop_variant_modal:
+      select: Seleccionar
+    tag_rule_form:
+      tag_rules:
+        variant_tagged_top: Variantes etiquetadas
+    webhook_endpoint_form:
+      event_types:
+        order_balance_due: Enviar webhook cuando se realice un pedido con saldo pendiente
+        payment_status_changed: Enviar webhook cuando cambie el estado del pago
+      test_endpoint: Probar el endpoint del webhook
+      url:
+        create_placeholder: Ingresa la URL del endpoint remoto del webhook
+  credit_payment_method:
+    errors:
+      customer_not_found: Cliente no encontrado
+      missing_payment: Falta el pago
+  customer_credit_service:
+    customer_missing: No hay ningún cliente asignado a este pedido
+  email_confirmation_help_html: 'Después de confirmar tu correo electrónico podrás acceder a tu cuenta de administración de esta organización. Consulta %{link} para conocer más sobre las funciones de %{sitename} y comenzar a usar tu perfil o tienda en línea."
+
+    '
+  email_confirmation_profile_created: '¡Se ha creado correctamente un perfil para %{name}!  Para activar tu perfil necesitamos confirmar esta dirección de correo electrónico.
+
+    '
+  enterprise_fee_by_name: Tarifa %{name} de %{role} %{enterprise_name}
+  enterprises_next_closing_html: Próximo cierre de pedidos <strong>en %{distance_of_time}</strong>
+  errors:
+    messages:
+      aspect_ratio_invalid: tiene una relación de aspecto no válida (las relaciones de aspecto válidas son %{authorized_aspect_ratios})
+      aspect_ratio_not_landscape: debe ser horizontal (el archivo actual es de %{width}x%{height}px)
+      aspect_ratio_not_portrait: debe ser vertical (el archivo actual es de %{width}x%{height}px)
+      aspect_ratio_not_square: debe ser cuadrada (el archivo actual es de %{width}x%{height}px)
+      aspect_ratio_not_x_y: debe ser %{authorized_aspect_ratios} (el archivo actual es de %{width}x%{height}px)
+      content_type_invalid:
+        one: tiene un tipo de contenido no válido (el tipo de contenido autorizado es %{authorized_human_content_types})
+        other: tiene un tipo de contenido no válido (los tipos de contenido autorizados son %{authorized_human_content_types})
+      content_type_spoofed:
+        one: tiene un tipo de contenido que no equivale al detectado a partir de su contenido (el tipo de contenido autorizado es %{authorized_human_content_types})
+        other: tiene un tipo de contenido que no equivale al detectado a partir de su contenido (los tipos de contenido autorizados son %{authorized_human_content_types})
+      dimension_height_not_greater_than_or_equal_to: el alto debe ser mayor o igual a %{length} píxeles
+      dimension_height_not_included_in: el alto no está entre %{min} y %{max} píxeles
+      dimension_max_not_included_in: debe ser menor o igual a %{width} x %{height} píxeles
+      dimension_min_not_included_in: debe ser mayor o igual a %{width} x %{height} píxeles
+      dimension_width_not_greater_than_or_equal_to: el ancho debe ser mayor o igual a %{length} píxeles
+      dimension_width_not_included_in: el ancho no está entre %{min} y %{max} píxeles
+      dimension_width_not_less_than_or_equal_to: el ancho debe ser menor o igual a %{length} píxeles
+      duration_not_between: la duración debe estar entre %{min} y %{max} (la duración actual es %{duration})
+      duration_not_equal_to: la duración debe ser igual a %{exact} (la duración actual es %{duration})
+      duration_not_greater_than: la duración debe ser mayor que %{min} (la duración actual es %{duration})
+      duration_not_greater_than_or_equal_to: la duración debe ser mayor o igual a %{min} (la duración actual es %{duration})
+      duration_not_less_than: la duración debe ser menor que %{max} (la duración actual es %{duration})
+      duration_not_less_than_or_equal_to: la duración debe ser menor o igual a %{max} (la duración actual es %{duration})
+      file_size_not_between: el tamaño del archivo debe estar entre %{min} y %{max} (el tamaño actual es %{file_size})
+      file_size_not_equal_to: el tamaño del archivo debe ser igual a %{exact} (el tamaño actual es %{file_size})
+      file_size_not_greater_than: el tamaño del archivo debe ser mayor que %{min} (el tamaño actual es %{file_size})
+      file_size_not_greater_than_or_equal_to: el tamaño del archivo debe ser mayor o igual a %{min} (el tamaño actual es %{file_size})
+      file_size_not_less_than: el tamaño del archivo debe ser menor que %{max} (el tamaño actual es %{file_size})
+      file_size_not_less_than_or_equal_to: el tamaño del archivo debe ser menor o igual a %{max} (el tamaño actual es %{file_size})
+      limit_max_exceeded:
+        one: demasiados archivos adjuntos (el máximo es %{max} archivos, se recibieron %{count})
+        other: demasiados archivos adjuntos (el máximo es %{max} archivos, se recibieron %{count})
+      limit_min_not_reached:
+        one: solo hay 1 archivo adjunto (debe haber al menos %{min} archivos)
+        other: hay %{count} archivos adjuntos (debe haber al menos %{min} archivos)
+      limit_out_of_range:
+        one: solo hay 1 archivo adjunto (debe haber entre %{min} y %{max} archivos)
+        other: el número total de archivos debe estar entre %{min} y %{max} archivos (hay %{count} archivos adjuntos)
+      pages_not_between: el número de páginas debe estar entre %{min} y %{max} (el número actual de páginas es %{pages})
+      pages_not_equal_to: el número de páginas debe ser igual a %{exact} (el número actual de páginas es %{pages})
+      pages_not_greater_than: el número de páginas debe ser mayor que %{min} (el número actual de páginas es %{pages})
+      pages_not_greater_than_or_equal_to: el número de páginas debe ser mayor o igual a %{min} (el número actual de páginas es %{pages})
+      pages_not_less_than: el número de páginas debe ser menor que %{max} (el número actual de páginas es %{pages})
+      pages_not_less_than_or_equal_to: el número de páginas debe ser menor o igual a %{max} (el número actual de páginas es %{pages})
+      total_file_size_not_between: el tamaño total de los archivos debe estar entre %{min} y %{max} (el tamaño actual es %{total_file_size})
+      total_file_size_not_equal_to: el tamaño total de los archivos debe ser igual a %{exact} (el tamaño actual es %{total_file_size})
+      total_file_size_not_greater_than: el tamaño total de los archivos debe ser mayor que %{min} (el tamaño actual es %{total_file_size})
+      total_file_size_not_greater_than_or_equal_to: el tamaño total de los archivos debe ser mayor o igual a %{min} (el tamaño actual es %{total_file_size})
+      total_file_size_not_less_than: el tamaño total de los archivos debe ser menor que %{max} (el tamaño actual es %{total_file_size})
+      total_file_size_not_less_than_or_equal_to: el tamaño total de los archivos debe ser menor o igual a %{max} (el tamaño actual es %{total_file_size})
+  fee_owner: Propietaria de la tarifa
+  gmap_load_failure: No se pudo cargar el mapa. Por favor, revisa la configuración de tu navegador y permite las cookies de terceros para este sitio web.
+  home_page_url: URL de la página de inicio (déjala en blanco para usar la página de inicio integrada)
+  inflections:
+    bucket:
+      one: cubeta
+      other: cubetas
+    pail:
+      one: cubo
+      other: cubos
+    plug:
+      one: plántula
+      other: plántulas
+    stem:
+      one: tallo
+      other: tallos
+  invalid_url: '''%{url}'' no es una URL válida'
+  invoice_column_price_per_unit_without_taxes: Precio por unidad (sin impuestos)
+  invoice_column_weight_volume: Peso / VOL.
+  js:
+    admin:
+      customers:
+        index:
+          customer_already_exists: '%{email} ya es cliente de %{shop_name}. Puedes encontrarlo en la lista de clientes.'
+      deleting_item_will_cancel_order: Esta operación dejará uno o más pedidos vacíos, que serán cancelados. ¿Deseas continuar?
+      modals:
+        available_credit_info:
+          message: Al hacer clic en el monto de crédito disponible se muestra una ventana con el registro de los créditos aplicados y/o deducidos del saldo de crédito del cliente. Las personas gerentes de la organización también pueden agregar créditos a la cuenta de un cliente con el botón 'agregar crédito', que aparece sobre el registro de créditos
+      orders:
+        cancel_the_order_html: Esto cancelará el pedido actual.<br />¿Seguro que quieres continuar?
+        could_not_add_item: No se pudo actualizar el pedido. Por favor, intenta de nuevo.
+        delete_line_items_html:
+          one: Esto eliminará un artículo del pedido.<br />¿Seguro que quieres continuar?
+          other: Esto eliminará %{count} artículos del pedido.<br />¿Seguro que quieres continuar?
+        restock_item: 'Reabastecer artículos: regresar este artículo al inventario'
+        restock_item_deleted_tooltip: Este producto ha sido eliminado y no se puede reabastecer
+        restock_items: 'Reabastecer artículos: regresar todos los artículos al inventario'
+      panels:
+        exchange_products:
+          no_variants: No hay variantes disponibles para este producto.
+    services:
+      create_linked_variants: crear variantes vinculadas [BETA]
+    trix:
+      bullets: Viñetas
+      heading1: Encabezado
+      hr: Línea horizontal
+      indent: Aumentar nivel
+      outdent: Disminuir nivel
+      quote: Cita
+  open_street_map_default_zoom: Zoom predeterminado de Open Street Map (1 = todo el mundo, 18 = nivel de calle; solo se usa cuando la casilla anterior está desmarcada)
+  open_street_map_fit_to_enterprises: Abrir el mapa con zoom para mostrar todas las organizaciones (cuando está desmarcada, el mapa se abre con la latitud, longitud y zoom predeterminados)
+  order_cycle_closed_next_steps: 'El ciclo de pedido que seleccionaste acaba de cerrar. ¡Por favor, contáctanos para completar tu pedido #%{order_number}!'
+  password_reset_requested: Si existe una cuenta con ese correo electrónico, recibirás un correo para restablecer tu contraseña
+  payment_mailer:
+    refund_available:
+      message: 'Se está reembolsando tu pago de %{amount} a %{shop}.
+
+        Acepta tu reembolso mediante el siguiente enlace.
+
+        '
+  payment_method_taler:
+    order_creation_failed: El servidor de pagos de Taler no pudo crear el pedido. Por favor, intenta de nuevo o contacta a la tienda.
+    order_summary: Pedido de Totianquiz
+  producer_mail_text_after: ''
+  products:
+    product_details:
+      choose_order_cycle_html: Por favor, <strong>elige cuándo quieres tu pedido</strong> para ver si este producto está disponible.
+      order_product: Pedir producto
+      unavailable: Este producto podría estar agotado o no estar disponible en los ciclos de pedido activos actuales.
+      unavailable_title: Producto no disponible
+    show:
+      title: '%{product} de %{enterprise}'
+  products_multiple_producers: Varias productoras
+  products_pagination:
+    info_tag: '%{from}-%{to} de %{count} productos'
+  registration:
+    steps:
+      contact:
+        whatsapp_phone_field_placeholder: p. ej. +52 55 1234 5678
+  report_header_balance_due: Saldo pendiente (%{currency_symbol})
+  report_header_credit_due: Crédito disponible (%{currency_symbol})
+  report_header_distributor_tax_status: Situación fiscal del distribuidor
+  report_header_hub_address_city: Colonia del grupo
+  report_header_hub_contact_email: Correo electrónico de contacto del grupo
+  report_header_hub_external_billing_id: ID de facturación externa del grupo
+  report_header_hub_phone: Teléfono del grupo
+  report_header_order_cycle_end_date: Fecha de cierre del ciclo de pedido
+  report_header_order_cycle_start_date: Fecha de apertura del ciclo de pedido
+  report_header_producer_abn_acn: RFC de la productora
+  report_header_producer_charges_gst: ¿La productora cobra IVA?
+  report_header_producer_charges_sales_tax?: Registrada para IVA
+  report_header_producer_tax_status: Situación fiscal de la productora
+  report_header_product_tax_category: Categoría de impuestos del producto
+  report_header_total: Total (%{currency_symbol})
+  report_header_total_excl_fees_and_tax: Total sin tarifas ni impuestos (%{currency_symbol})
+  report_header_total_fees_excl_tax: Total de tarifas sin impuestos (%{currency_symbol})
+  report_header_total_tax_on_fees: Total de impuestos sobre tarifas (%{currency_symbol})
+  report_header_total_tax_on_product: Total de impuestos sobre el producto (%{currency})
+  report_line_line_items: artículos
+  report_xero_configuration: Configuración de Xero
+  shop:
+    messages:
+      customer_required:
+        require_login_link_html: Si ya eres un cliente aprobado, %{login} para continuar.
+  spree:
+    admin:
+      images:
+        edit:
+          subtitle: Se recomienda un tamaño cuadrado a partir de 440px por 440px.
+          title: Editar imagen de "%{resource_name}"
+        new:
+          use_uploader: Por favor, usa el cargador de imágenes de esta página para agregar una imagen.
+      orders:
+        add_product:
+          cannot_add_item_to_shipped_order: No se puede agregar un artículo a un pedido enviado
+        bulk_credit:
+          could_not_credit: 'No se pudo acreditar el pedido #%{order_number}: %{message}'
+        index:
+          resend_confirmation_confirm_html: Esto reenviará el correo de confirmación al cliente.<br />¿Seguro que quieres continuar?
+          selected:
+            other: '%{count} pedidos seleccionados'
+          send_invoice_confirm_html: Esto enviará por correo electrónico las facturas a los clientes de todos los pedidos completos seleccionados. <br>¿Seguro que quieres continuar?
+        shipment:
+          mark_as_shipped_message_html: Esto marcará el pedido como Enviado.<br />¿Seguro que quieres continuar?
+      products:
+        image:
+          subtitle: Se recomienda un tamaño cuadrado a partir de 440px por 440px.
+        new:
+          search_for_enterprises: Buscar organizaciones
+      return_authorizations:
+        new:
+          back_to_return_authorizations_list: Volver a la lista de autorizaciones de devolución
+      tab:
+        oidc_settings: Configuración de OIDC
+      taxons:
+        form:
+          dfc_id: URI de DFC
+          meta_description: Meta descripción
+          meta_keywords: Meta palabras clave
+          meta_title: Meta título
+      users:
+        form:
+          admin: ¿Con permisos de superadministración?
+    api:
+      toggle_api_key_view: Mostrar la vista de la clave de API para la persona usuaria
+    instance_url: URL de la instancia
+    internal_payment_not_voidable: El pago no se puede anular
+    mail_settings_notice_html: <b>Los cambios que hagas aquí son temporales</b> y solo sirven para depurar; pueden revertirse más adelante. <br>Los cambios permanentes se hacen en los secretos del servidor y se aplican con <a href='https://github.com/totianquiz/ofn-install'>ofn-install</a>. Contacta al equipo técnico de Totianquiz para más detalles.
+    paypal:
+      flash:
+        no_payment_found: No se encontró ningún pago pendiente de PayPal
+    return_authorization_updated: Autorización de devolución actualizada
+    show_api_key_view_toggled: ¡Se cambió la opción de mostrar la vista de la clave de API!
+    tag_rule: Regla de etiqueta
+    users:
+      authorised_shops:
+        no_default_saved_cards_tooltip: Debes marcar una tarjeta de crédito como predeterminada para permitir cargos.
+      customer_account_transactions:
+        transaction_date: Fecha de la transacción
+      webhook_endpoints:
+        title: Endpoints de webhook
+        url:
+          header: URL del endpoint
+  spree_admin_enterprises_showing: Mostrando %{count} de %{total}
+  system_step1_text_html: <a href="/shops">Busca</a> en nuestras diversas tiendas independientes alimentos locales de temporada. Busca por colonia y categoría de alimentos, o según prefieras entrega o recolección.
+  taler:
+    amount_mismatch: El pedido cambió después de que iniciaste el pago. Por favor, contacta a la tienda acerca de tu pago e intenta de nuevo.
+  webhook_endpoints:
+    create:
+      error: No se pudo crear el endpoint del webhook
+      success: Endpoint del webhook creado correctamente
+    destroy:
+      error: No se pudo eliminar el endpoint del webhook
+      success: Endpoint del webhook eliminado correctamente
+    test:
+      success: Se enviarán algunos datos de prueba a la URL del webhook
+      unsupported: No hay datos de prueba para este tipo de webhook

@@ -1,0 +1,135 @@
+# Totianquiz (Pylon México): marca en los textos en inglés.
+# Se carga después de config/locales/en.yml. Generado reemplazando
+# "Open Food Network"/"OFN" por Totianquiz, más algunos textos reescritos.
+en:
+  admin:
+    enterprises:
+      change_type_form:
+        connect_ofn: Connect through Totianquiz
+        hub_shop_description_text: Your enterprise is the backbone of your local food system. You aggregate produce from other enterprises and can sell it through your shop on Totianquiz.
+        producer_description_text: Add your products to Totianquiz, allowing hubs to stock your products in their stores.
+        producer_hub_description_text: Your enterprise is the backbone of your local food system. You can sell your own produce as well as produce aggregated from other enterprises through your shopfront on Totianquiz.
+        producer_shop_description_text: Sell your products directly to customers through your very own Totianquiz shopfront.
+        profile_description_text: People can find and contact you on Totianquiz. Your enterprise will be visible on the map, and will be searchable in listings.
+      form:
+        permalink:
+          link_to_front_tip: A direct link to your shopfront on Totianquiz.
+          ofn_uid: Totianquiz UID
+          ofn_uid_tip: The unique id used to identify the enterprise on Totianquiz.
+        primary_details:
+          visible_in_search_tip: Shops can be <br />1. publicly visible, appearing on Totianquiz map and listings. <br />2. Hidden on maps and listings but referenced by other shops and linked in their profile. <br />3. Completely hidden.
+        stripe_connect:
+          confirm_modal:
+            part1: Stripe is a payment processing service that allows shops on Totianquiz to accept credit card payments from customers.
+            part2: To use this feature, you must connect your Stripe account to Totianquiz. Clicking 'I Agree' below will redirect to you the Stripe website where you can connect an existing Stripe account, or create a new one if you don't already have one.
+            part3: This will allow Totianquiz to accept credit card payments from customers on your behalf. Please note that you will need to maintain your own Stripe account, pay the fees Stripe charges and handle any chargebacks and customer service yourself.
+          stripe_connect_intro: To accept payments using credit card, you will need to connect your stripe account to Totianquiz. Use the button to the right to get started.
+        white_label:
+          hide_ofn_navigation: Hide Totianquiz navigation
+      welcome:
+        welcome_title: Welcome to Totianquiz!
+    matomo_settings:
+      edit:
+        config_instructions_html: Here you can configure Totianquiz Matomo integration. The Matomo URL below should point to the Matomo instance where the user tracking information will be sent to; if it is left empty, Matomo user tracking will be disabled. The Site ID field is not mandatory but useful if you are tracking more than one website on a single Matomo instance; it can be found on the Matomo instance console.
+    terms_of_service_have_been_updated_html: 'Totianquiz''s Terms of Service have been updated: %{tos_link}'
+  brandstory_part5_strong: We call it Totianquiz.
+  components_profiles_popover: Profiles do not have a shopfront on Totianquiz, but may have their own physical or online shop elsewhere
+  enterprise_mailer:
+    welcome:
+      email_community_html: We also have an online forum for community discussion related to Totianquiz software and the unique challenges of running a food enterprise. You are encouraged to join in. We are constantly evolving and your input into this forum will shape what happens next. %{link}
+      userguide: Totianquiz User Guide
+  enterprise_shop_show_error: The shop you are looking for doesn't exist or is inactive on Totianquiz. Please check other shops.
+  errors:
+    internal_server_error:
+      message_html: <b>Please try again.</b><p>This may be a temporary problem. Click the back button to return to the previous screen or go back to the <a href='/'>home page</a> and try again.</p><b>We're on it.</b><p>We record all errors, so we are probably already working on a fix.</p><b>Contact us</b><p>If the problem persists or is urgent, please get in touch and tell us as much as possible about what you were doing when the error happened.</p>
+    not_found:
+      message_html: <b>Please try again.</b><p>This may be a temporary problem. Click the back button to return to the previous screen or go back to the <a href='/'>home page</a> and try again.</p><b>Contact us</b><p>If the problem persists or is urgent, please get in touch and tell us as much as possible about the page you were looking for.</p>
+  groups_signup_contact_text: 'Get in touch to discover what Totianquiz can do for you:'
+  groups_signup_motivation6: Whatever your role in your local food movement, we're ready to help. However you come to wonder what Totianquiz would look like or is doing in your part of the world, let's start the conversation.
+  home: Totianquiz
+  js:
+    admin:
+      panels:
+        enterprise_package:
+          hub_profile_text1: 'People can find and contact you on Totianquiz. Your enterprise will be visible on the map, and will be searchable in listings.
+
+            '
+          hub_profile_text2: 'Having a profile, and making connections within your local food system through Totianquiz will always be free.
+
+            '
+          hub_shop_text1: 'Your enterprise is the backbone of your local food system. You aggregate produce from other enterprises and can sell it through your shop on Totianquiz.
+
+            '
+          producer_hub_text1: 'Your enterprise is the backbone of your local food system. You can sell your own produce as well as produce aggregated from other enterprises through your shopfront on Totianquiz.
+
+            '
+          producer_hub_text3: 'Totianquiz aims to support as many hub models as possible, so no matter your situation, we want to provide the tools you need to run your organisation or local food business.
+
+            '
+          producer_shop_text1: 'Sell your products directly to customers through your very own Totianquiz shopfront.
+
+            '
+          profile_only_text2: 'If you prefer to focus on producing food, and want to leave the work of selling it to someone else, you won''t require a shop on Totianquiz.
+
+            '
+          profile_only_text3: 'Add your products to Totianquiz, allowing hubs to stock your products in their stores.
+
+            '
+        enterprise_producer:
+          non_producer_text1: 'Non-producers do not produce any food themselves, meaning that they cannot create their own products for sale through Totianquiz.
+
+            '
+          producer_text2: 'Producers can also perform other functions, such as aggregating food from other enterprises and selling it through a shop on Totianquiz.
+
+            '
+    registration:
+      welcome_to_ofn: Welcome to Totianquiz!
+  legal:
+    cookies_policy:
+      desc_part_2: At Totianquiz we respect your privacy. We only use the cookies that are necessary to provide our online food marketplace. We do not sell any of your data.
+      disabling_cookies_desc: 'As a user you can always allow, block or delete Totianquiz’s or any other website cookies whenever you want to through your browser’s setting control. Each browser has a different operative. Here are the links:'
+      disabling_cookies_note: But be aware that if you delete or modify the essential cookies used by Totianquiz, the website won’t work, you will not be able to add anything to your cart neither to checkout for instance.
+  menu_5_url: /
+  payment_mailer:
+    authorize_payment:
+      subject: Please authorize your payment to %{distributor} on Totianquiz
+  producers_join: Mexican producers are now welcome to join Totianquiz.
+  registration:
+    steps:
+      about:
+        success: Success! %{enterprise} added to Totianquiz
+      finished:
+        login: You can change or update your enterprise at any stage by logging into Totianquiz and going to Admin.
+      introduction:
+        registration_outcome1_html: Your profile helps people <strong>find</strong> and <strong>contact</strong> you on Totianquiz.
+        registration_outcome3: It's also the first step towards trading on Totianquiz, or opening an online store.
+      social:
+        website_placeholder: eg. totianquiz.mx
+  report_header_ofn_uid: Totianquiz UID
+  sell_ask_services: Ask us about Totianquiz services.
+  sell_embed: We can also embed a Totianquiz shop in your own website.
+  sell_headline: Get on Totianquiz!
+  sell_hubs_detail: Set up a profile for your food enterprise or organisation on Totianquiz. At any time you can upgrade your profile to a multi-producer shop.
+  sell_listing_price: Creating a profile on Totianquiz is free. To learn about the conditions for opening and running a shop, get in touch with us.
+  sell_producers_detail: Set up a profile for your business on Totianquiz in just minutes.  At any time you can upgrade your profile to an online store and sell your products direct to customers.
+  shared:
+    footer:
+      footer_join_body: Create a listing, shop or group directory on Totianquiz.
+      footer_legal_text_html: Totianquiz runs on Open Food Network, a free and open source software platform. Our content is licensed with %{content_license} and our code with %{code_license}.
+      footer_secure_text: Totianquiz uses SSL encryption (2048 bit RSA) everywhere to keep your shopping and payment information private. Our servers do not store your credit card details and payments are processed by PCI-compliant services.
+    mailers:
+      powered_by:
+        open_food_network: Totianquiz
+    register_call:
+      selling_on_ofn: Interested in getting on Totianquiz?
+  spree:
+    admin:
+      overview:
+        enterprises_header:
+          ofn_with_tip: Enterprises are Producers and/or Hubs and are the basic unit of organisation within Totianquiz.
+        products:
+          products_tip: The products that you sell through Totianquiz.
+    user_mailer:
+      confirmation_instructions:
+        subject: Please confirm your Totianquiz account
+  title: Totianquiz

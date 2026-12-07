@@ -1,0 +1,221 @@
+# Totianquiz (Pylon México): textos propios en español de México.
+#
+# Este archivo se carga DESPUÉS de config/locales/es.yml (ver
+# config/initializers/totianquiz.rb), así que cada clave de aquí reemplaza a la
+# original. Solo se incluyen las claves que cambian; todo lo demás sigue viniendo
+# del es.yml de Open Food Network, que se actualiza con cada versión.
+#
+# Contenido:
+#   - Marca: "Open Food Network" / "OFN" -> Totianquiz.
+#   - México: Estado (no Provincia), RFC (no NIF/CIF), pesos, celular, recolección.
+#   - Textos que es.yml dejaba en inglés.
+#
+# Las claves que no existen en es.yml (texto en inglés) están en es.faltantes.yml.
+es:
+  # --- Marca -----------------------------------------------------------------
+  title: "Totianquiz"
+  home: "Totianquiz"
+  powered_by: "Impulsado por"
+  home_hero: "Imagen de portada"
+  logo_mobile: "Logo para celular (75x26)"
+  logo_mobile_svg: "Logo para celular (SVG)"
+  # "Acerca de" en el menú superior: el original llevaba a katuma.org (España).
+  # Se muestra u oculta desde Admin > Configuración > Contenido (menu_5).
+  menu_5_url: "/"
+
+  brandstory_part5_strong: "Le llamamos Totianquiz."
+  producers_join: "Las productoras de México ya pueden unirse a Totianquiz."
+  components_profiles_popover: "Los perfiles no tienen una tienda en Totianquiz, pero pueden tener su propia tienda física o en línea en otro lugar"
+  enterprise_shop_show_error: "La tienda que buscas no existe o no está activa en Totianquiz. Visita otras tiendas."
+  groups_signup_contact_text: "Ponte en contacto para descubrir qué puede hacer Totianquiz por ti:"
+  groups_signup_motivation6: "Sea cual sea tu papel en el movimiento de alimentos locales, estamos listos para ayudar. Si te preguntas cómo funcionaría Totianquiz en tu región, empecemos a platicar."
+  report_header_ofn_uid: "UID de Totianquiz"
+
+  sell_headline: "¡Vende en Totianquiz!"
+  sell_producers_detail: "Crea el perfil de tu organización en Totianquiz en cuestión de minutos. En cualquier momento puedes convertir tu perfil en una tienda en línea y vender tus productos directamente a los consumidores."
+  sell_hubs_detail: "Crea un perfil para tu organización en Totianquiz. En cualquier momento puedes convertir tu perfil en una tienda con productos de varias productoras."
+  # El original hablaba de precios de OFN España (500 €). Pendiente definir las condiciones de Totianquiz.
+  sell_listing_price: "Crear un perfil en Totianquiz es gratis. Para conocer las condiciones para abrir y administrar una tienda, escríbenos."
+  sell_embed: "También podemos integrar una tienda de Totianquiz en tu propio sitio web."
+  sell_ask_services: "Pregúntanos por los servicios de Totianquiz"
+
+  admin:
+    terms_of_service_have_been_updated_html: "Se actualizaron los términos y condiciones de Totianquiz: %{tos_link}"
+    enterprises:
+      change_type_form:
+        connect_ofn: "Conectar a través de Totianquiz"
+        hub_shop_description_text: "Tu organización es la columna vertebral de un sistema de consumo local. Reúne productos de otras organizaciones y véndelos en tu tienda de Totianquiz."
+        producer_description_text: "Sube tus productos a Totianquiz para que los grupos de consumo puedan venderlos."
+        producer_hub_description_text: "Tu organización es la columna vertebral de un sistema de consumo local. Reúne tus productos y los de otras organizaciones y véndelos en tu tienda de Totianquiz."
+        profile_description_text: "La gente podrá encontrarte y ponerse en contacto contigo en Totianquiz. Tu organización será visible en el mapa y aparecerá en las búsquedas."
+      form:
+        business_address:
+          select_state: "Selecciona un estado"
+        business_details:
+          abn: "RFC"
+        permalink:
+          link_to_front_tip: "Enlace directo a tu tienda en Totianquiz"
+          ofn_uid: "UID de Totianquiz"
+          ofn_uid_tip: "Identificador único de la organización en Totianquiz."
+        stripe_connect:
+          stripe_connect_intro: "Para aceptar pagos con tarjeta, necesitas conectar tu cuenta de Stripe con Totianquiz. Usa el botón de la derecha para comenzar."
+          confirm_modal:
+            part2: "Para usar esta función debes conectar tu cuenta de Stripe con Totianquiz. Al hacer clic en 'Acepto' irás al sitio de Stripe, donde puedes conectar una cuenta existente o crear una nueva."
+            part3: "Esto permitirá que Totianquiz acepte pagos con tarjeta de tus clientes en tu nombre. Ten en cuenta que tú mantienes tu propia cuenta de Stripe, pagas sus comisiones y atiendes los reembolsos y el servicio al cliente."
+        white_label:
+          hide_ofn_navigation: "Ocultar la navegación de Totianquiz"
+      welcome:
+        welcome_title: "¡Te damos la bienvenida a Totianquiz!"
+    customers:
+      index:
+        select_state: "Selecciona un estado"
+    matomo_settings:
+      edit:
+        config_instructions_html: "Aquí puedes configurar la integración con Matomo. La URL de Matomo debe apuntar a la instancia de Matomo que recibirá la información de seguimiento; si se deja vacía, el seguimiento se desactiva. El ID del sitio es opcional, pero sirve si rastreas más de un sitio en la misma instancia de Matomo; lo encuentras en la consola de Matomo."
+        info_html: "Matomo es una aplicación de analítica web y para celulares. Puedes instalar Matomo en tu propio servidor o usar un servicio en la nube. Más información en <a href='http://matomo.org' target='_blank'>matomo.org</a>."
+    number_localization:
+      number_localization_settings: "Formato de números"
+    order_cycles:
+      exchange_form:
+        pickup_instructions_placeholder: "Instrucciones de recolección"
+      form:
+        delivery_details: "Detalles de recolección / entrega"
+      simple_form:
+        customer_instructions_placeholder: "Notas de recolección o entrega"
+    orders:
+      bulk_management:
+        group_buy_unit_size: "Tamaño de unidad para compra en grupo"
+    reports:
+      bulk_coop:
+        name: "Compra colectiva"
+    stripe_connect_settings:
+      edit:
+        account_id: "ID de cuenta"
+
+  enterprise_mailer:
+    welcome:
+      userguide: "Guía de uso de Totianquiz"
+      email_community_html: "También tenemos un foro en línea para conversar sobre Totianquiz y los retos de operar una organización de alimentos. Te invitamos a participar: tus aportaciones nos ayudan a mejorar. %{link}"
+
+  payment_mailer:
+    authorize_payment:
+      subject: "Autoriza tu pago a %{distributor} en Totianquiz"
+
+  errors:
+    internal_server_error:
+      message_html: "<b>Por favor, inténtalo de nuevo.</b><p>Puede tratarse de un problema temporal. Haz clic en el botón «Atrás» para volver a la pantalla anterior o regresa a la <a href='/'>página de inicio</a> e inténtalo de nuevo.</p><b>Estamos en ello.</b><p>Registramos todos los errores que ocurren, así que es probable que ya estemos trabajando para solucionarlo.</p><b>Contáctanos</b><p>Si el problema continúa o es urgente, escríbenos y cuéntanos con el mayor detalle posible qué estabas haciendo cuando apareció el error.</p>"
+    not_found:
+      message_html: "<b>Por favor, inténtalo de nuevo.</b><p>Puede tratarse de un problema temporal. Haz clic en el botón «Atrás» para volver a la pantalla anterior o regresa a la <a href='/'>página de inicio</a> e inténtalo de nuevo.</p><b>Contáctanos</b><p>Si el problema continúa o es urgente, escríbenos y cuéntanos con el mayor detalle posible qué página buscabas.</p>"
+
+  js:
+    registration:
+      welcome_to_ofn: "¡Te damos la bienvenida a Totianquiz!"
+    admin:
+      panels:
+        enterprise_package:
+          hub_profile_text1: "La gente puede encontrarte y ponerse en contacto contigo en Totianquiz. Tu organización será visible en el mapa y aparecerá en las búsquedas.\n"
+          hub_profile_text2: "Tener un perfil y crear vínculos en Totianquiz es gratis.\n"
+          hub_shop_text1: "Tu organización es la columna vertebral de un sistema de consumo local. Reúne productos de otras organizaciones y véndelos en tu tienda de Totianquiz.\n"
+          producer_hub_text1: "Tu organización es la columna vertebral de un sistema de consumo local. Reúne tus productos y los de otras organizaciones y véndelos en tu tienda de Totianquiz.\n"
+          producer_hub_text3: "Totianquiz busca apoyar tantos modelos de organización como sea posible y darte las herramientas que necesitas para operar la tuya.\n"
+          producer_shop_text1: "Vende tus productos directamente a los consumidores con tu tienda en Totianquiz.\n"
+          profile_only_text2: "Si prefieres concentrarte en producir y dejar la venta a otras organizaciones, no necesitas una tienda en Totianquiz.\n"
+          profile_only_text3: "Sube tus productos a Totianquiz para que los grupos de consumo puedan venderlos.\n"
+        enterprise_producer:
+          non_producer_text1: "Las organizaciones que no producen alimentos no pueden crear sus propios productos para ofrecerlos en Totianquiz.\n"
+          producer_text2: "Las productoras también pueden reunir productos de otras organizaciones y venderlos en su tienda de Totianquiz.\n"
+
+  legal:
+    cookies_policy:
+      desc_part_2: "En Totianquiz respetamos tu privacidad. Solo usamos las cookies necesarias para ofrecerte el servicio de compraventa de alimentos en línea. No vendemos tus datos."
+      disabling_cookies_desc: "Como usuario, puedes permitir, bloquear o eliminar las cookies de Totianquiz o de cualquier otro sitio web cuando quieras desde la configuración de tu navegador. Cada navegador funciona de forma distinta. Aquí tienes los enlaces:"
+      disabling_cookies_note: "Ten en cuenta que si eliminas o modificas las cookies esenciales que usa Totianquiz, el sitio no funcionará: por ejemplo, no podrás agregar productos a tu carrito ni hacer pedidos."
+
+  registration:
+    steps:
+      about:
+        success: "¡Listo! %{enterprise} se agregó a Totianquiz"
+        enterprise_abn: "RFC"
+      finished:
+        login: "Puedes cambiar o actualizar los datos de tu organización en cualquier momento: inicia sesión en Totianquiz y entra a Admin."
+      introduction:
+        registration_outcome1_html: "Tu perfil ayuda a las personas a <strong>encontrarte</strong> y <strong>contactarte</strong> en Totianquiz."
+        registration_outcome3: "También es el primer paso para empezar en Totianquiz o abrir una tienda en línea."
+      social:
+        website_placeholder: "p. ej. totianquiz.mx"
+
+  shared:
+    footer:
+      footer_join_body: "Crea un perfil, una tienda o un directorio en Totianquiz."
+      footer_legal_text_html: "Totianquiz funciona con Open Food Network, una plataforma libre y de código abierto. Nuestro contenido tiene una licencia %{content_license} y nuestro código %{code_license}."
+      footer_secure_text: "Totianquiz usa cifrado SSL en todo el sitio para mantener privada la información de compras y pagos. Nuestros servidores no guardan los datos de tarjetas y los pagos los procesan servicios que cumplen con PCI."
+    mailers:
+      powered_by:
+        open_food_network: "Totianquiz"
+        powered_html: "Tu experiencia de compra es posible gracias a %{open_food_network}."
+    register_call:
+      selling_on_ofn: "¿Te interesa vender en Totianquiz?"
+
+  spree:
+    admin:
+      overview:
+        enterprises_header:
+          ofn_with_tip: "Las organizaciones son productoras y/o grupos de consumo, y son la unidad básica de Totianquiz."
+        products:
+          products_tip: "Los productos que vendes en Totianquiz."
+      orders:
+        shipment:
+          mark_as_shipped_label_message: "Enviar al cliente un correo de aviso de envío/recolección."
+      payment_methods:
+        stripe_connect:
+          account_id: "ID de cuenta"
+          connect_one: "Conectar una"
+    user_mailer:
+      confirmation_instructions:
+        subject: "Confirma tu cuenta de Totianquiz"
+    shipment_mailer:
+      shipped_email:
+        picked_up_subject: "Aviso de recolección"
+    users:
+      api_keys:
+        title: "Clave de API"
+    # México se divide en estados, no en provincias.
+    state: "Estado"
+    states: "Estados"
+    editing_state: "Editando estado"
+
+  # --- México ----------------------------------------------------------------
+  # Identificación fiscal: RFC (en España NIF/CIF).
+  abn: "RFC:"
+  must_have_valid_business_number: "%{enterprise_name} debe tener un RFC válido para poder usar facturas."
+
+  state: "Estado"
+  admin_enterprise_groups_contact_state_id: "Estado"
+  admin_share_state: "Estado"
+  report_header_billing_state: "Estado de facturación"
+  report_header_ship_state: "Estado de entrega"
+  checkout:
+    step1:
+      address:
+        state_id:
+          label: "Estado"
+
+  pick_up: "Recolección"
+  system_step3_html: "3. Recoger"
+  producer_mail_delivery_instructions: "Instrucciones de recolección/entrega de productos:"
+  spree_admin_eg_pickup_from_school: "p. ej. 'Recolección en la cooperativa'"
+  select_a_coordinator_for_your_order_cycle: "Selecciona un coordinador para tu ciclo de pedido"
+
+  api_customer_credit: "Crédito por API: %{description}"
+  report_header_total_max: "Total máx."
+
+  order_management:
+    reports:
+      enterprise_fee_summary:
+        formats:
+          csv:
+            header:
+              total_amount: "Total $"
+          html:
+            header:
+              total_amount: "Total $"
