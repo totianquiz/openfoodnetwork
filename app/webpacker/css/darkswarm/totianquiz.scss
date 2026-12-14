@@ -1,0 +1,16 @@
+// Totianquiz (Pylon México): ajustes de estilo propios. Ver config/totianquiz/README.md.
+
+// Logo del encabezado más grande (OFN: 44px de alto en una barra de 64px).
+.top-bar .ofn-logo img {
+  max-height: 56px;
+}
+
+// Logo del encabezado en celular (OFN: 75x26 fijo en una barra de 2.8em).
+.tab-bar .ofn-logo {
+  padding: 4px 0 0 9px;
+
+  img {
+    width: auto;
+    height: 36px;
+  }
+}

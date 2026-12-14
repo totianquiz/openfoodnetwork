@@ -22,5 +22,6 @@
           %p
             %strong
               = t :brandstory_part5_strong
-          %p
-            = t :brandstory_part6
+          - if t(:brandstory_part6).present?
+            %p
+              = t :brandstory_part6

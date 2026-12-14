@@ -14,7 +14,11 @@ aislados para poder fusionar las versiones nuevas de OFN sin conflictos.
 | `config/initializers/totianquiz.rb` | Carga los archivos anteriores después de `config/locales` y renueva la caché cuando cambian. |
 | `app/webpacker/images/logo-white-notext.png` | Isotipo blanco de Totianquiz (centro de la portada y pie de página). |
 | `public/favicon.ico` | Ícono de la pestaña. |
-| `app/views/shared/_footer.html.haml` | El enlace "GitHub" del pie apunta a este fork: la licencia AGPL pide ofrecer el código de la versión que corre en el sitio. |
+| `app/views/shared/_footer.html.haml` | El enlace "GitHub" del pie apunta a este fork: la licencia AGPL pide ofrecer el código de la versión que corre en el sitio. Debajo, el crédito a Pylon México y Keting Media (`shared.footer.footer_credit_html`). |
+| `app/views/home/_brandstory.html.haml` | No muestra `brandstory_part6` si está vacío (el texto de "Consume con valores" de Pylon tiene un párrafo menos que el original). |
+| `app/assets/javascripts/darkswarm/services/map_configuration.js.erb.coffee` | Centro inicial del mapa: oriente de la CDMX (Iztapalapa / Tláhuac), zoom 12. |
+| `app/views/map/index.html.haml`, `app/views/shared/_map.html.haml` | El mapa general (/map) siempre abre en ese centro en vez de ajustarse a todas las tiendas. Los mapas de redes (/groups) siguen ajustándose a sus tiendas. |
+| `app/webpacker/css/darkswarm/totianquiz.scss` (importado al final de `all.scss`) | Logo del encabezado más grande, en computadora y celular. |
 
 Los logos del encabezado, del pie y la foto de portada no están en el código: se
 suben desde Admin > Configuración > Contenido.

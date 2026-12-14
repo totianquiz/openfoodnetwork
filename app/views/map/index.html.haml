@@ -13,4 +13,5 @@
   - cache(*CacheService::FragmentCaching.ams_all_properties) do
     = inject_properties
 
-= render partial: "shared/map"
+-# Totianquiz: el mapa general siempre abre en el oriente de la CDMX (ver MapConfiguration).
+= render partial: "shared/map", locals: { fit_to_enterprises: false }

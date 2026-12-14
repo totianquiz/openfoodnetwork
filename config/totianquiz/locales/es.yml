@@ -23,7 +23,15 @@ es:
   # Se muestra u oculta desde Admin > Configuración > Contenido (menu_5).
   menu_5_url: "/"
 
-  brandstory_part5_strong: "Le llamamos Totianquiz."
+  # Portada, sección "Consume con valores" (texto de Pylon México, 2026-12-14).
+  # brandstory_part6 vacío no se muestra (ver app/views/home/_brandstory.html.haml).
+  brandstory_intro: "Sembramos comunidades alimentarias"
+  brandstory_part1: "Nosotras empezamos desde abajo. Con productoras y productores listos para garantizar el abastecimiento de nuestros alimentos y el resguardo de la identidad cultural gastronómica de nuestros antepasados. Con compradores conscientes cuyas compras semanales coadyuvan a la reducción de gases de efecto invernadero y ayudan a sostener comunidades alimentarias para construir un mundo mejor."
+  brandstory_part2: "Queremos también que los y las consumidoras conozcan las historias de producción de cada alimento que se llevan a la boca, que sepan paso a paso también la cadena de distribución, para que cada vez pongamos más atención en nuestra huella ecológica individual y colectiva."
+  brandstory_part3: "Nuestra plataforma de código abierto funciona en cualquier lugar y lo cambia todo."
+  brandstory_part4: "Le llamamos Totianquiz, que significa “nuestro tianguis” en náhuatl, evocando la autosuficiencia alimentaria y la historia prehispánica de los tianguis como espacios de construcción comunitaria como concepto creado por nuestros antepasados aztecas, el tianguis ha sido replicado en todo el mundo, ahora lo retomamos en formato digital."
+  brandstory_part5_strong: "Todos amamos la comida, queremos que todos y todas amemos y apoyemos a quienes la producen."
+  brandstory_part6: ""
   producers_join: "Las productoras de México ya pueden unirse a Totianquiz."
   components_profiles_popover: "Los perfiles no tienen una tienda en Totianquiz, pero pueden tener su propia tienda física o en línea en otro lugar"
   enterprise_shop_show_error: "La tienda que buscas no existe o no está activa en Totianquiz. Visita otras tiendas."
@@ -146,6 +154,7 @@ es:
 
   shared:
     footer:
+      footer_credit_html: "Totianquiz ha sido reprogramado para México por Pylon México, A.C. (%{pylon_link}) gracias al apoyo y solidaridad de Keting Media, S.A. de C.V."
       footer_join_body: "Crea un perfil, una tienda o un directorio en Totianquiz."
       footer_legal_text_html: "Totianquiz funciona con Open Food Network, una plataforma libre y de código abierto. Nuestro contenido tiene una licencia %{content_license} y nuestro código %{code_license}."
       footer_secure_text: "Totianquiz usa cifrado SSL en todo el sitio para mantener privada la información de compras y pagos. Nuestros servidores no guardan los datos de tarjetas y los pagos los procesan servicios que cumplen con PCI."

@@ -11,5 +11,5 @@
       %ui-gmap-google-map{options: "map.additional_options", center: "map.center", zoom: "map.zoom",
                           styles: "map.styles", draggable: "true"}
         %map-search
-        %ui-gmap-markers{models: "OfnMap.enterprises", fit: "true",
+        %ui-gmap-markers{models: "OfnMap.enterprises", fit: local_assigns.fetch(:fit_to_enterprises, true).to_s,
                          coords: "'self'", icon: "'icon'", click: "'reveal'"}

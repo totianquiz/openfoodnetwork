@@ -32,7 +32,13 @@ en:
       edit:
         config_instructions_html: Here you can configure Totianquiz Matomo integration. The Matomo URL below should point to the Matomo instance where the user tracking information will be sent to; if it is left empty, Matomo user tracking will be disabled. The Site ID field is not mandatory but useful if you are tracking more than one website on a single Matomo instance; it can be found on the Matomo instance console.
     terms_of_service_have_been_updated_html: 'Totianquiz''s Terms of Service have been updated: %{tos_link}'
-  brandstory_part5_strong: We call it Totianquiz.
+  brandstory_intro: We sow food communities
+  brandstory_part1: We start from the ground up. With women and men producers ready to secure our food supply and to safeguard the culinary cultural identity of our ancestors. With conscious shoppers whose weekly purchases help reduce greenhouse gas emissions and sustain food communities to build a better world.
+  brandstory_part2: We also want consumers to know the production story of every food they eat, and to understand the distribution chain step by step, so that we pay more and more attention to our individual and collective ecological footprint.
+  brandstory_part3: Our open source platform works anywhere and changes everything.
+  brandstory_part4: "We call it Totianquiz, which means “our tianguis” (our market) in Nahuatl, evoking food self-sufficiency and the pre-Hispanic history of the tianguis as a space for building community. A concept created by our Aztec ancestors, the tianguis has been replicated all over the world; now we bring it back in digital form."
+  brandstory_part5_strong: We all love food; we want all of us to love and support the people who produce it.
+  brandstory_part6: ""
   components_profiles_popover: Profiles do not have a shopfront on Totianquiz, but may have their own physical or online shop elsewhere
   enterprise_mailer:
     welcome:
@@ -114,6 +120,7 @@ en:
   sell_producers_detail: Set up a profile for your business on Totianquiz in just minutes.  At any time you can upgrade your profile to an online store and sell your products direct to customers.
   shared:
     footer:
+      footer_credit_html: Totianquiz has been reprogrammed for Mexico by Pylon México, A.C. (%{pylon_link}) with the support and solidarity of Keting Media, S.A. de C.V.
       footer_join_body: Create a listing, shop or group directory on Totianquiz.
       footer_legal_text_html: Totianquiz runs on Open Food Network, a free and open source software platform. Our content is licensed with %{content_license} and our code with %{code_license}.
       footer_secure_text: Totianquiz uses SSL encryption (2048 bit RSA) everywhere to keep your shopping and payment information private. Our servers do not store your credit card details and payments are processed by PCI-compliant services.

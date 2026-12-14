@@ -1,9 +1,10 @@
 angular.module('Darkswarm').factory "MapConfiguration", ->
   new class MapConfiguration
     options:
+      # Totianquiz: oriente de la Ciudad de México (Iztapalapa / Tláhuac).
       center:
-        latitude: -37.4713077
-        longitude: 144.7851531
+        latitude: 19.31
+        longitude: -99.04
       cluster_icon: "/map_icons/map_009-cluster.svg"
       zoom: 12
       additional_options:
