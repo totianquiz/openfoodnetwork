@@ -10,6 +10,7 @@ aislados para poder fusionar las versiones nuevas de OFN sin conflictos.
 |---|---|
 | `config/totianquiz/locales/es.yml` | Textos en español de México: marca Totianquiz, Estado (no Provincia), RFC, recolección, etc. Escrito a mano. |
 | `config/totianquiz/locales/es.faltantes.yml` | Traducción de las claves que no existen en `config/locales/es.yml` (sin esto se verían en inglés). |
+| `config/totianquiz/locales/es.signos.yml` | Agrega el signo de apertura (¡) a los textos de `config/locales/es.yml` que solo tenían el de cierre. |
 | `config/totianquiz/locales/en.yml` | Marca Totianquiz en los textos en inglés. |
 | `config/initializers/totianquiz.rb` | Carga los archivos anteriores después de `config/locales` y renueva la caché cuando cambian. |
 | `app/webpacker/images/logo-white-notext.png` | Isotipo blanco de Totianquiz (centro de la portada y pie de página). |
@@ -20,7 +21,7 @@ aislados para poder fusionar las versiones nuevas de OFN sin conflictos.
 | `app/views/map/index.html.haml`, `app/views/shared/_map.html.haml` | El mapa general (/map) siempre abre en ese centro en vez de ajustarse a todas las tiendas. Los mapas de redes (/groups) siguen ajustándose a sus tiendas. |
 | `app/webpacker/css/darkswarm/totianquiz.scss` (importado al final de `all.scss`) | Logo del encabezado más grande (computadora y celular) y tamaños de los logos del pie. |
 | `app/views/shared/_footer.html.haml` (pie, más) | Ícono de Pylon México junto a las redes; cada correo de `footer_email` (separados por comas, se configura en Admin > Configuración > Contenido) se muestra como enlace; logos de OFN, Pylon México y Keting Media bajo el logo de Totianquiz. |
-| `app/webpacker/images/totianquiz/` | Logos blancos con fondo transparente de Pylon México (completo e ícono) y Keting Media. El de OFN es `public/default_images/ofn-logo-footer.png`. |
+| `app/webpacker/images/totianquiz/` | Logos blancos con fondo transparente de Pylon México (completo, y el ícono con el círculo cerrado abajo) y Keting Media. El de OFN es `public/default_images/ofn-logo-footer.png`. |
 | `app/views/shared/menu/_offcanvas_menu.html.haml` | Corrige "Español" repetido en el menú de celular (el original comparaba un símbolo con un texto). |
 
 Los logos del encabezado, del pie y la foto de portada no están en el código: se

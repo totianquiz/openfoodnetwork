@@ -1,0 +1,33 @@
+# Totianquiz (Pylon México): signos de admiración de apertura (¡) que faltan en
+# los textos en español de Open Food Network (config/locales/es.yml).
+# Se carga después de config/locales (ver config/initializers/totianquiz.rb).
+es:
+  email_confirmation_greeting: "¡Hola, %{contact}!"
+  email_signup_welcome: "¡Te damos la bienvenida a %{sitename}!"
+  successfully_created: "¡%{resource} se ha creado exitosamente!"
+  successfully_removed: "¡%{resource} ha sido eliminado exitosamente!"
+  successfully_updated: "¡%{resource} ha sido actualizado exitosamente!"
+  admin:
+    subscriptions:
+      details:
+        invalid_error: "¡Ups! Por favor, completa todos los campos obligatorios..."
+      pause_failure_msg: "¡Lo sentimos, no se pudo pausar!"
+    variant_overrides:
+      index:
+        new_powertip: 'Estos productos están disponibles para añadirlos a tu inventario. Haz clic en "Añadir" para añadir un producto a tu inventario o "Ocultar" para ocultarlo de la vista. ¡Siempre puedes cambiar de idea!'
+  js:
+    admin:
+      panels:
+        enterprise_status:
+          status_title: "¡%{name} está configurado y listo para funcionar!"
+  producers:
+    signup:
+      start_free_profile: "¡Empieza con un perfil gratuito y amplíalo cuando quieras!"
+  registration:
+    steps:
+      type:
+        headline: "¡Último paso para añadir %{enterprise}!"
+  spree:
+    account_updated: "¡Cuenta actualizada!"
+    successfully_created: "¡%{resource} se ha creado exitosamente!"
+    successfully_updated: "¡%{resource} ha sido actualizado exitosamente!"

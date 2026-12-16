@@ -169,6 +169,7 @@ es:
     footer:
       footer_credit_html: "Totianquiz ha sido reprogramado para México por Pylon México, A.C. (%{pylon_link}) gracias al apoyo y solidaridad de Keting Media, S.A. de C.V."
       footer_join_body: "Crea un perfil, una tienda o un directorio en Totianquiz."
+      footer_join_cta: "¡Cuéntame más!"
       footer_legal_text_html: "Totianquiz funciona con Open Food Network, una plataforma libre y de código abierto. Nuestro contenido tiene una licencia %{content_license} y nuestro código %{code_license}."
       footer_secure_text: "Totianquiz usa cifrado SSL en todo el sitio para mantener privada la información de compras y pagos. Nuestros servidores no guardan los datos de tarjetas y los pagos los procesan servicios que cumplen con PCI."
     mailers:
