@@ -32,6 +32,18 @@ es:
   brandstory_part4: "Le llamamos Totianquiz, que significa “nuestro tianguis” en náhuatl, evocando la autosuficiencia alimentaria y la historia prehispánica de los tianguis como espacios de construcción comunitaria como concepto creado por nuestros antepasados aztecas, el tianguis ha sido replicado en todo el mundo, ahora lo retomamos en formato digital."
   brandstory_part5_strong: "Todos amamos la comida, queremos que todos y todas amemos y apoyemos a quienes la producen."
   brandstory_part6: ""
+
+  # Textos de Pylon México (2026-12-16).
+  # Página Tiendas (/shops), a la que lleva "Comprar ahora".
+  shops_headline: "Compras colectivas"
+  shops_text: "El ciclo de producción de los alimentos marca el ritmo de trabajo de las personas campesinas y viceversa. El ciclo de consumo también debe adaptarse a ello en beneficio de nuestro futuro como especie en la madre tierra."
+  # Página Redes (/groups).
+  groups_text: "Cada alimento tiene una historia única. Cada persona o comunidad campesina tiene algo diferente que ofrecer. Nuestras redes son personas campesinas, colectivos, grupos y distribuidores que comparten nuestros valores sociales, éticos, ambientales y culturales. Cada producto contiene esta información para que hagas una compra consciente del ciclo de producción y de la cadena de distribución en nuestro compromiso, no sólo por un comercio justo, sino por la construcción equitativa de relaciones de consumo que fortalezcan los lazos entre productores, consumidores y sus respectivas comunidades."
+  # Búsqueda sin resultados en Productoras y Tiendas (mientras se registran).
+  search_no_results_html: "Registro en proceso"
+  # Ventana de registro / inicio de sesión: tuteo y ortografía.
+  forgot_password: "¿Olvidaste tu contraseña?"
+  choose_password: "Escoge una contraseña"
   producers_join: "Las productoras de México ya pueden unirse a Totianquiz."
   components_profiles_popover: "Los perfiles no tienen una tienda en Totianquiz, pero pueden tener su propia tienda física o en línea en otro lugar"
   enterprise_shop_show_error: "La tienda que buscas no existe o no está activa en Totianquiz. Visita otras tiendas."
@@ -118,6 +130,7 @@ es:
   js:
     registration:
       welcome_to_ofn: "¡Te damos la bienvenida a Totianquiz!"
+      signup_or_login: "Empieza registrándote (o iniciando sesión)"
     admin:
       panels:
         enterprise_package:

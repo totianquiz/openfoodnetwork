@@ -23,10 +23,11 @@
           %i.ofn-i_071-globe
           = t('language_name')
         %ul
-          - OpenFoodNetwork::I18nConfig.selectable_locales.each do |l|
-            - if I18n.locale != l
-              %li
-                %a{href: "?locale=#{l.to_s}" }= t('language_name', locale: l)
+          -# Totianquiz: locale_options ya excluye el idioma actual. El original comparaba
+          -# I18n.locale (símbolo) con un texto y repetía "Español" en la lista.
+          - OpenFoodNetwork::I18nConfig.locale_options.each do |l|
+            %li
+              %a{href: "?locale=#{l}" }= t('language_name', locale: l)
     %li
     - if spree_current_user.nil?
       = render 'shared/menu/signed_out'

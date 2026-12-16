@@ -14,3 +14,40 @@
     height: 36px;
   }
 }
+
+// Pie de página: ícono de Pylon México junto a Instagram (mismo tamaño que los íconos).
+footer .footer-local .social-icons a.totianquiz-social-logo img {
+  height: 1.5rem;
+  width: auto;
+  margin: 0 0 0 0.4rem;
+  vertical-align: top;
+}
+
+// Pie de página: logos de OFN, Pylon México y Keting Media bajo el logo de Totianquiz.
+footer .footer-local .row .totianquiz-partners {
+  display: flex;
+  align-items: center;
+  gap: 1.1rem;
+  margin: 0 0 20px;
+
+  a {
+    display: inline-flex;
+  }
+
+  img {
+    width: auto;
+    margin: 0;
+  }
+
+  img.ofn {
+    height: 28px;
+  }
+
+  img.pylon {
+    height: 44px;
+  }
+
+  img.keting {
+    height: 16px;
+  }
+}

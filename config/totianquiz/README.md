@@ -18,7 +18,10 @@ aislados para poder fusionar las versiones nuevas de OFN sin conflictos.
 | `app/views/home/_brandstory.html.haml` | No muestra `brandstory_part6` si está vacío (el texto de "Consume con valores" de Pylon tiene un párrafo menos que el original). |
 | `app/assets/javascripts/darkswarm/services/map_configuration.js.erb.coffee` | Centro inicial del mapa: oriente de la CDMX (Iztapalapa / Tláhuac), zoom 12. |
 | `app/views/map/index.html.haml`, `app/views/shared/_map.html.haml` | El mapa general (/map) siempre abre en ese centro en vez de ajustarse a todas las tiendas. Los mapas de redes (/groups) siguen ajustándose a sus tiendas. |
-| `app/webpacker/css/darkswarm/totianquiz.scss` (importado al final de `all.scss`) | Logo del encabezado más grande, en computadora y celular. |
+| `app/webpacker/css/darkswarm/totianquiz.scss` (importado al final de `all.scss`) | Logo del encabezado más grande (computadora y celular) y tamaños de los logos del pie. |
+| `app/views/shared/_footer.html.haml` (pie, más) | Ícono de Pylon México junto a las redes; cada correo de `footer_email` (separados por comas, se configura en Admin > Configuración > Contenido) se muestra como enlace; logos de OFN, Pylon México y Keting Media bajo el logo de Totianquiz. |
+| `app/webpacker/images/totianquiz/` | Logos blancos con fondo transparente de Pylon México (completo e ícono) y Keting Media. El de OFN es `public/default_images/ofn-logo-footer.png`. |
+| `app/views/shared/menu/_offcanvas_menu.html.haml` | Corrige "Español" repetido en el menú de celular (el original comparaba un símbolo con un texto). |
 
 Los logos del encabezado, del pie y la foto de portada no están en el código: se
 suben desde Admin > Configuración > Contenido.

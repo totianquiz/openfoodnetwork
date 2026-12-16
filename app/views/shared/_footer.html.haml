@@ -45,6 +45,9 @@
               - if ContentConfig.footer_instagram_url.present?
                 %a{href: ContentConfig.footer_instagram_url}
                   %i.ofn-i_043-instagram
+              -# Totianquiz: Pylon México junto a las redes sociales.
+              %a.totianquiz-social-logo{href: "https://pylon-mexico.org/", target: "_blank", title: "Pylon México"}
+                %img{src: image_pack_path("totianquiz/pylon-mexico-icono-blanco.png"), alt: "Pylon México"}
               - if ContentConfig.footer_linkedin_url.present?
                 %a{href: ContentConfig.footer_linkedin_url}
                   %i.ofn-i_042-linkedin
@@ -54,10 +57,11 @@
               - if ContentConfig.footer_pinterest_url.present?
                 %a{href: ContentConfig.footer_pinterest_url}
                   %i.ofn-i_045-pintrest
-          - if ContentConfig.footer_email.present?
+          -# Totianquiz: muestra cada correo de footer_email (separados por comas) en vez de
+          -# un solo enlace "Envíanos un correo".
+          - ContentConfig.footer_email.to_s.split(/[\s,;]+/).compact_blank.each do |email|
             %p
-              %a{href: ContentConfig.footer_email.reverse, mailto: true, target: '_blank'}
-                = t '.footer_contact_email'
+              %a{href: email.reverse, mailto: true, target: '_blank'}= email
           = render_markdown(ContentConfig.footer_links_md).html_safe
 
 
@@ -101,6 +105,14 @@
         .small-12.medium-3.medium-offset-2.columns.text-left
           %a{href: main_app.root_path}
             %img{src: ContentConfig.url_for(:footer_logo), width: "220"}
+          -# Totianquiz: logos de Open Food Network, Pylon México y Keting Media.
+          .totianquiz-partners
+            %a{href: "https://openfoodnetwork.org/", target: "_blank", title: "Open Food Network"}
+              %img.ofn{src: "/default_images/ofn-logo-footer.png", alt: "Open Food Network"}
+            %a{href: "https://pylon-mexico.org/", target: "_blank", title: "Pylon México"}
+              %img.pylon{src: image_pack_path("totianquiz/pylon-mexico-blanco.png"), alt: "Pylon México"}
+            %a{href: "https://www.ketingmedia.com/", target: "_blank", title: "Keting Media"}
+              %img.keting{src: image_pack_path("totianquiz/keting-media-blanco.png"), alt: "Keting Media"}
         .small-12.medium-5.columns.text-left
           %p.text-small
             - if platform_terms_required?
